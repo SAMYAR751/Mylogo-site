@@ -1,0 +1,85 @@
+@font-face {
+    font-family: Vazir;
+    src: url(../font/Vazir\ Light.ttf) format("truetype");
+    font-display: swap;
+}
+:root {
+    --bg-dark: #0f172a;
+    --bg-card: #1e293b;
+    --bg-light: #ffffff;
+    --text-dark: #f1f5f9;
+    --text-light: #0f172a;
+    --text-gray: #94a3b8;
+    --border: rgba(71, 85, 105, 0.5);
+    --shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.3);
+    --purple: #8b5cf6;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --btn-border: rgba(255, 255, 255, 0.2);
+    --btn-bg: rgba(255, 255, 255, 0.03);
+    --btn-text: rgba(255, 255, 255, 0.7);
+    --menu-border: rgba(255, 255, 255, 0.1);
+}
+[data-theme="light"] {
+    --bg-dark: #e8ecf1;
+    --bg-card: #d5d8dd;
+    --text-dark: #1a1a2e;
+    --text-gray: #475569;
+    --border: rgba(0, 0, 0, 0.1);
+    --shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.08);
+    --glass-bg: rgba(255, 255, 255, 0.6);
+    --btn-border: rgba(0, 0, 0, 0.12);
+    --btn-bg: rgba(255, 255, 255, 0.3);
+    --btn-text: rgba(0, 0, 0, 0.6);
+    --menu-border: rgba(0, 0, 0, 0.08);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Vazir', 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    direction: rtl;
+    min-height: 100vh;
+    background: var(--bg-dark);
+    color: var(--text-dark);
+    padding: 20px;
+    transition: background 0.5s ease;
+}
+.theme-toggle {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: var(--shadow);
+}
+.theme-toggle:hover {
+    transform: translate(10px) scale(1.1);
+    border-color: var(--purple);
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+}
+.theme-toggle i {
+    font-size: 22px;
+    color: var(--text-dark);
+    transition: all 0.4s ease;
+}
+.menu {
+    display: flex;
+    padding: 50px 15px;
+}
