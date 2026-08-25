@@ -3,14 +3,788 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MyLogo</title>
+
+    <title>MyLogo — Developer & Designer</title>
+
     <link rel="stylesheet" href="./assets/css/index.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
+
 <body>
-    <div class="menu">
+
+    <!-- Background -->
+    <div class="background">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+
+        <div class="particles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
     </div>
-    <div class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></div>
+
+
+    <!-- Navbar -->
+    <header class="menu">
+
+        <div class="logo">
+            <h3 class="Logo">Mylogo</h3>
+        </div>
+
+        <nav class="btn-center">
+
+            <button class="btn-menu" onclick="location.href='#home'">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </button>
+
+            <button class="btn-menu" onclick="location.href='#projects'">
+                <i class="fas fa-code"></i>
+                <span>Projects</span>
+            </button>
+
+            <button class="btn-menu" onclick="location.href='#about'">
+                <i class="fas fa-user"></i>
+                <span>About</span>
+            </button>
+
+            <button class="btn-menu" onclick="location.href='#skills'">
+                <i class="fas fa-layer-group"></i>
+                <span>Skills</span>
+            </button>
+
+            <button class="btn-menu" onclick="location.href='#contact'">
+                <i class="fas fa-envelope"></i>
+                <span>Contact</span>
+            </button>
+
+        </nav>
+
+        <!-- Login / Register -->
+        <div class="login">
+
+            <button class="btn-menu">
+                <i class="fas fa-right-to-bracket"></i>
+                <span>Login</span>
+            </button>
+
+            <button class="btn-menu">
+                <i class="fas fa-user-plus"></i>
+                <span>Register</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Theme -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+
+    <main>
+
+        <!-- HOME -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="badge">
+                    <span class="status-dot"></span>
+                    Available for new projects
+                </div>
+
+                <h1>
+                    Turning Ideas
+                    <span>Into Reality.</span>
+                </h1>
+
+                <p>
+                    Developer & Designer creating modern websites,
+                    applications and digital experiences with clean
+                    design, creative ideas and powerful technology.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="primary-btn">
+                        View Projects
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="secondary-btn">
+                        Get In Touch
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat-card">
+                        <strong>10+</strong>
+                        <span>Projects</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <strong>5+</strong>
+                        <span>Technologies</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <strong>∞</strong>
+                        <span>Ideas</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Visual -->
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-1"></div>
+                <div class="orbit orbit-2"></div>
+                <div class="orbit orbit-3"></div>
+
+                <div class="energy-ring"></div>
+
+                <div class="core-box">
+
+                    <div class="core-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+
+                    <strong>MYLOGO</strong>
+
+                    <small>
+                        Developer / Designer
+                    </small>
+
+                    <div class="core-line"></div>
+
+                </div>
+
+
+                <div class="floating-card card-one">
+                    <i class="fab fa-github"></i>
+                    <span>Open Source</span>
+                </div>
+
+                <div class="floating-card card-two">
+                    <i class="fas fa-bolt"></i>
+                    <span>Fast & Modern</span>
+                </div>
+
+                <div class="floating-card card-three">
+                    <i class="fas fa-palette"></i>
+                    <span>Creative UI</span>
+                </div>
+
+                <div class="floating-card card-four">
+                    <i class="fas fa-terminal"></i>
+                    <span>Clean Code</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section projects" id="projects">
+
+            <div class="section-title reveal">
+
+                <span>MY WORK</span>
+
+                <h2>
+                    Featured Projects
+                </h2>
+
+                <p>
+                    Things I've built, designed and experimented with.
+                </p>
+
+            </div>
+
+
+            <div class="project-grid">
+
+                <article class="project-box reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+
+                        <span>01</span>
+                    </div>
+
+                    <h3>Personal Website</h3>
+
+                    <p>
+                        A modern personal portfolio with responsive
+                        design, smooth animations and interactive UI.
+                    </p>
+
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="project-box reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+
+                        <span>02</span>
+                    </div>
+
+                    <h3>BoxZero</h3>
+
+                    <p>
+                        A technology ecosystem focused on software,
+                        digital products, tools and creative projects.
+                    </p>
+
+                    <div class="tags">
+                        <span>C#</span>
+                        <span>Web</span>
+                        <span>API</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="project-box reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+
+                        <span>03</span>
+                    </div>
+
+                    <h3>BXZ-LANG</h3>
+
+                    <p>
+                        A programming language project created to
+                        explore compilers, parsers and runtimes.
+                    </p>
+
+                    <div class="tags">
+                        <span>C#</span>
+                        <span>.NET</span>
+                        <span>Runtime</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="project-box reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+
+                        <span>04</span>
+                    </div>
+
+                    <h3>BoxZero Browser</h3>
+
+                    <p>
+                        A modern desktop browser concept focused on
+                        speed, personalization and clean interfaces.
+                    </p>
+
+                    <div class="tags">
+                        <span>WPF</span>
+                        <span>.NET</span>
+                        <span>WebView</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="project-box reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+
+                        <span>05</span>
+                    </div>
+
+                    <h3>GhastMan</h3>
+
+                    <p>
+                        A 3D game experiment built around C++,
+                        custom runtime systems and modern rendering.
+                    </p>
+
+                    <div class="tags">
+                        <span>C++</span>
+                        <span>CMake</span>
+                        <span>SDL3</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+
+                <article class="project-box reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+
+                        <span>06</span>
+                    </div>
+
+                    <h3>Creative UI</h3>
+
+                    <p>
+                        Experimental interface concepts combining
+                        motion, interaction and modern visual design.
+                    </p>
+
+                    <div class="tags">
+                        <span>UI</span>
+                        <span>UX</span>
+                        <span>Motion</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+
+            <div class="about-box reveal">
+
+                <div class="about-visual">
+
+                    <div class="about-orbit"></div>
+
+                    <div class="about-logo">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <span class="small-title">
+                        ABOUT ME
+                    </span>
+
+                    <h2>
+                        Building things
+                        <span>that matter.</span>
+                    </h2>
+
+                    <p>
+                        I'm a developer and designer who enjoys
+                        turning ideas into useful and beautiful
+                        digital experiences.
+                    </p>
+
+                    <p>
+                        I enjoy learning new technologies,
+                        creating projects and experimenting with
+                        new ideas.
+                    </p>
+
+                    <div class="about-items">
+
+                        <div>
+                            <i class="fas fa-check"></i>
+                            Clean Code
+                        </div>
+
+                        <div>
+                            <i class="fas fa-check"></i>
+                            Modern Design
+                        </div>
+
+                        <div>
+                            <i class="fas fa-check"></i>
+                            Creative Ideas
+                        </div>
+
+                        <div>
+                            <i class="fas fa-check"></i>
+                            Continuous Learning
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="section skills" id="skills">
+
+            <div class="section-title reveal">
+
+                <span>EXPERTISE</span>
+
+                <h2>
+                    My Skills
+                </h2>
+
+                <p>
+                    Technologies and tools I enjoy working with.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+                <div class="skill-box reveal">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML</h3>
+
+                    <div class="progress">
+                        <span style="width:95%"></span>
+                    </div>
+
+                    <small>95%</small>
+                </div>
+
+
+                <div class="skill-box reveal">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS</h3>
+
+                    <div class="progress">
+                        <span style="width:90%"></span>
+                    </div>
+
+                    <small>90%</small>
+                </div>
+
+
+                <div class="skill-box reveal">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+
+                    <div class="progress">
+                        <span style="width:75%"></span>
+                    </div>
+
+                    <small>75%</small>
+                </div>
+
+
+                <div class="skill-box reveal">
+                    <i class="fas fa-code"></i>
+                    <h3>C#</h3>
+
+                    <div class="progress">
+                        <span style="width:70%"></span>
+                    </div>
+
+                    <small>70%</small>
+                </div>
+
+
+                <div class="skill-box reveal">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+
+                    <div class="progress">
+                        <span style="width:80%"></span>
+                    </div>
+
+                    <small>80%</small>
+                </div>
+
+
+                <div class="skill-box reveal">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>UI Design</h3>
+
+                    <div class="progress">
+                        <span style="width:85%"></span>
+                    </div>
+
+                    <small>85%</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+
+            <div class="contact-box reveal">
+
+                <div class="contact-content">
+
+                    <span class="small-title">
+                        CONTACT
+                    </span>
+
+                    <h2>
+                        Have an idea?
+                        <span>Let's build it.</span>
+                    </h2>
+
+                    <p>
+                        Have a project, idea or something interesting
+                        in mind? Let's turn it into something awesome.
+                    </p>
+
+                    <a href="mailto:hello@example.com"
+                       class="contact-btn">
+
+                        Get In Touch
+
+                        <i class="fas fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <div class="contact-decoration">
+
+                    <div class="contact-circle circle-a"></div>
+                    <div class="contact-circle circle-b"></div>
+                    <div class="contact-circle circle-c"></div>
+
+                    <i class="fas fa-paper-plane"></i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <h3>Mylogo</h3>
+
+                <p>
+                    Developer & Designer
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="socials">
+
+                <a href="#">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-telegram"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 MyLogo. All rights reserved.
+            </span>
+
+            <span>
+                Built with
+                <i class="fas fa-heart"></i>
+                & code.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="./assets/js/theme.js"></script>
+
+    <script>
+
+        /* Reveal */
+
+        const reveals =
+            document.querySelectorAll(".reveal");
+
+        const revealObserver =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("active");
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.12
+                }
+            );
+
+        reveals.forEach(element => {
+            revealObserver.observe(element);
+        });
+
+
+        /* 3D Card */
+
+        const cards =
+            document.querySelectorAll(
+                ".project-box, .skill-box, .stat-card"
+            );
+
+        cards.forEach(card => {
+
+            card.addEventListener("mousemove", e => {
+
+                const rect =
+                    card.getBoundingClientRect();
+
+                const x =
+                    e.clientX - rect.left;
+
+                const y =
+                    e.clientY - rect.top;
+
+                const rotateX =
+                    ((y / rect.height) - .5) * -8;
+
+                const rotateY =
+                    ((x / rect.width) - .5) * 8;
+
+                card.style.transform =
+                    `perspective(900px)
+                     rotateX(${rotateX}deg)
+                     rotateY(${rotateY}deg)
+                     translateY(-10px)`;
+
+            });
+
+            card.addEventListener("mouseleave", () => {
+
+                card.style.transform = "";
+
+            });
+
+        });
+
+
+        /* Mouse Glow */
+
+        document.addEventListener("mousemove", e => {
+
+            document.documentElement.style.setProperty(
+                "--mouse-x",
+                e.clientX + "px"
+            );
+
+            document.documentElement.style.setProperty(
+                "--mouse-y",
+                e.clientY + "px"
+            );
+
+        });
+
+    </script>
+
 </body>
-<script src="./assets/js/theme.js"></script>
 </html>
